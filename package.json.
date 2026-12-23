@@ -1,0 +1,12 @@
+{
+  "name": "g2-feedback-bot",
+  "version": "1.0.0",
+  "description": "Bot de feedback da G2",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.19.3"
+  }
+}
